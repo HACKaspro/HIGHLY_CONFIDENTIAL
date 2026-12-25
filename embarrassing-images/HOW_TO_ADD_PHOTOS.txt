@@ -1,0 +1,19 @@
+KITTU PHOTO ARCHIVE — HOW TO ADD PHOTOS
+
+1. Put all your pictures in this folder (embarrassing-images).
+2. Open photos.json in a text editor.
+3. Add each image filename to the list, keeping the quotation marks and commas.
+4. Save. There is no fixed photo limit.
+
+Example:
+[
+  "photo1.jpg",
+  "photo2.jpg",
+  "akshara-at-the-party.png",
+  "another-photo.webp"
+]
+
+Supported common formats: .jpg, .jpeg, .png, .webp, .gif
+Use simple filenames (avoid quotation marks). The order in photos.json is the order
+they appear in the slideshow. The gallery has Previous, Next, and Play/Pause controls.
+Photos have no captions.
